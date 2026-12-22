@@ -18,7 +18,6 @@ Minha rotina é dedicada ao crescimento: estudo pela manhã, trabalho à tarde e
 | Projeto | Descrição |
 |---|---|
 | [**LONE WAR**](https://github.com/MiniPrince4/lonewar) | Jogo de tiro em primeira pessoa para PC e Android, desenvolvido na engine Godot. |
-| [**Portfólio**](https://github.com/MiniPrince4/portfolio) | Site pessoal em HTML e CSS com apresentação, projetos e contato. |
 
 ## 🎓 Formação
 
